@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aplicação para buscar informações de endereço através do CEP"
+    />
+    <title>Busca de CEP - ViaCEP</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🔍 Busca de CEP</h1>
+
+      <div class="search-group">
+        <input
+          type="text"
+          id="cepInput"
+          placeholder="Digite o CEP (ex: 01310-100)"
+          maxlength="9"
+          autocomplete="off"
+        />
+        <button id="searchButton">Buscar</button>
+      </div>
+
+      <div id="loadingSpinner">
+        <div class="spinner"></div>
+      </div>
+
+      <div id="errorContainer"></div>
+
+      <div id="resultContainer"></div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
